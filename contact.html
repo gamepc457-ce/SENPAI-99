@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Contact — SENPAI 神" />
+    <title>Contact — SENPAI 神</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="Go to Home">
+          <img class="logo-img" src="SANDEEP.png" width="32" height="32" alt="SENPAI 神 logo" />
+          <span class="wordmark">SENPAI 神</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <button id="menuToggle" class="icon-btn mobile-only" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <ul id="navMenu" class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="theme-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 3v2m0 14v2m9-9h-2M5 12H3m14.95 5.95-1.414-1.414M7.464 7.464 6.05 6.05m12.728 0-1.414 1.414M7.464 16.536 6.05 17.95" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="main" role="main">
+      <!-- Contact Hero Section -->
+      <section class="section contact-hero">
+        <div class="container">
+          <div class="contact-hero-inner" data-fade>
+            <div class="contact-hero-content" data-fade-up>
+              <h1 class="contact-title">
+                <span class="contact-icon">📧</span>
+                Let's Connect
+              </h1>
+              <p class="lead contact-lead">
+                Ready to collaborate on something amazing? I'm always excited to hear about new projects, 
+                opportunities, or just to chat about tech and innovation.
+              </p>
+              <div class="contact-cta">
+                <a href="#contact-form" class="btn primary">Send Message</a>
+                <a href="mailto:GAMEPC457@GMAIL.COM?subject=Hello%20from%20Portfolio&body=Hi%20there%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you.%0A%0ABest%20regards" class="btn">Email Directly</a>
+              </div>
+            </div>
+            <div class="contact-hero-visual" data-fade>
+              <div class="contact-orb">
+                <div class="orb-glow"></div>
+                <div class="orb-core">
+                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Methods Section -->
+      <section class="section contact-methods">
+        <div class="container">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="contact-methods-grid" data-fade>
+            <div class="contact-method-card" data-fade-up>
+              <div class="method-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Email</h3>
+              <p>GAMEPC457@GMAIL.COM</p>
+              <a href="mailto:GAMEPC457@GMAIL.COM?subject=Hello%20from%20Portfolio&body=Hi%20there%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you.%0A%0ABest%20regards" class="method-link" onclick="this.textContent='Opening Email...'; setTimeout(() => this.textContent='Send Email', 2000);">Send Email</a>
+            </div>
+
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form Section -->
+      <section id="contact-form" class="section contact-form-section">
+        <div class="container">
+          <div class="contact-form-container" data-fade>
+            <div class="form-header">
+              <h2 class="section-title">Send a Message</h2>
+              <p class="form-subtitle">I'll get back to you within 24 hours</p>
+            </div>
+            
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" required>
+                  <div class="error" id="firstNameError"></div>
+                </div>
+                <div class="form-field">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" required>
+                  <div class="error" id="lastNameError"></div>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+                <div class="error" id="emailError"></div>
+              </div>
+
+              <div class="form-field">
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" required>
+                <div class="error" id="subjectError"></div>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project, question, or just say hello..."></textarea>
+                <div class="error" id="messageError"></div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn primary submit-btn">
+                  <span class="btn-text">Send Message</span>
+                  <span class="btn-loading" style="display: none;">
+                    <svg class="loading-spinner" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Links Section -->
+      <section class="section social-section">
+        <div class="container">
+          <h2 class="section-title">Connect & Follow</h2>
+          <div class="social-grid" data-fade>
+
+
+            <a href="https://discord.gg/Ec5Vsrf7" class="social-card" aria-label="Discord" data-fade-up target="_blank" rel="noopener noreferrer">
+              <div class="social-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z" fill="currentColor"/>
+                </svg>
+              </div>
+              <h3>Discord</h3>
+              <p>@senpai_dev</p>
+            </a>
+
+            <a href="https://www.instagram.com/mr__senpai_0/" class="social-card" aria-label="Instagram" data-fade-up target="_blank" rel="noopener noreferrer">
+              <div class="social-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Instagram</h3>
+              <p>@mr__senpai_0</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> SANDEEP. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/motion@10.16.2/dist/motion.min.js" defer></script>
+    <script src="script.js" defer></script>
+    <div id="pageTransition" class="page-transition" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  </body>
+</html>
+
+
+
